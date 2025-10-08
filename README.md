@@ -1,0 +1,2 @@
+# Studigi
+All student platform
